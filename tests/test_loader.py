@@ -81,7 +81,7 @@ def test_repo_engineering_plugin_loads_cleanly() -> None:
 
     spec = load_plugin_spec("engineering", repo_root)
     assert spec.id == "engineering"
-    assert spec.license == "All Rights Reserved"
+    assert spec.license == "MIT"
 
     resolved = resolve_plugin("engineering", repo_root)
     assert len(resolved.rules) == 1

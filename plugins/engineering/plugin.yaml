@@ -1,8 +1,8 @@
 id: engineering
 display_name: Engineering Standards
 version: 1.0.0
-author: Neketek
-license: All Rights Reserved
+author: Mykyta Balakin
+license: MIT
 description: Universal engineering, code style, stack/tooling security, secrets hygiene, licensing, and Git workflow rules.
 
 suggested_prompts:

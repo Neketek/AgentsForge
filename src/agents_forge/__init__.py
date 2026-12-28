@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Mykyta Balakin
+# SPDX-License-Identifier: MIT
+
 """AgentsForge — vendor-agnostic compiler for AI agent rules, skills, and plugin bundles."""
 
 from __future__ import annotations

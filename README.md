@@ -32,6 +32,8 @@ uv run aforge build --plugin engineering --target agents-md --out . --check
 .\scripts\check_all.ps1
 ```
 
-## License
+## License & Attribution
 
-All Rights Reserved (proprietary / closed-source unless explicitly stated otherwise).
+Copyright (c) 2026 **Mykyta Balakin**.
+
+Licensed under the **MIT License** — see [`LICENSE`](./LICENSE) for details.

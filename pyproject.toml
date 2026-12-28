@@ -7,6 +7,11 @@ name = "agents-forge"
 version = "0.1.0"
 description = "Vendor-agnostic, data-driven compiler for AI agent rules, skills, and plugin bundles."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Mykyta Balakin" },
+]
 requires-python = ">=3.11"
 dependencies = [
     "PyYAML>=6.0.2",
