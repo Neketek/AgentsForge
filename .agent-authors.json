@@ -1,0 +1,10 @@
+{
+  "format": "AI: <Tool> (<Model>) <<tool-slug>@ai.local>",
+  "agents": {
+    "antigravity/gemini": {
+      "tool": "Antigravity",
+      "model": "Gemini",
+      "author": "AI: Antigravity (Gemini) <antigravity@ai.local>"
+    }
+  }
+}

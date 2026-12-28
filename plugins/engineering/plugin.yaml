@@ -1,0 +1,18 @@
+id: engineering
+display_name: Engineering Standards
+version: 1.0.0
+author: Neketek
+license: All Rights Reserved
+description: Universal engineering, code style, stack/tooling security, secrets hygiene, licensing, and Git workflow rules.
+
+suggested_prompts:
+  - Review this module against our engineering and data-separation guidelines
+  - Evaluate MCP and tooling options for this task including security posture and open bugs
+  - Audit this repository for hardcoded literals, exposed secrets, or license blockers
+
+include:
+  rules:
+    - engineering-style
+  skills: []
+  agents: []
+  mcp: []
