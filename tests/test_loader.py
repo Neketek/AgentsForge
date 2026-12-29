@@ -86,3 +86,17 @@ def test_repo_engineering_plugin_loads_cleanly() -> None:
     resolved = resolve_plugin("engineering", repo_root)
     assert len(resolved.rules) == 1
     assert resolved.rules[0].trigger == RuleTrigger.ALWAYS_ON
+
+
+def test_repo_bethesda_modding_plugin_loads_cleanly() -> None:
+    repo_root = Path(__file__).resolve().parents[1]
+    assert "bethesda-modding" in discover_plugin_ids(repo_root)
+
+    spec = load_plugin_spec("bethesda-modding", repo_root)
+    assert spec.id == "bethesda-modding"
+    assert spec.license == "MIT"
+
+    resolved = resolve_plugin("bethesda-modding", repo_root)
+    assert len(resolved.rules) == 1
+    assert resolved.rules[0].id == "bethesda-modding"
+    assert resolved.rules[0].trigger == RuleTrigger.ALWAYS_ON

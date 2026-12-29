@@ -1,0 +1,18 @@
+id: bethesda-modding
+display_name: Bethesda Modding
+version: 1.0.0
+author: Mykyta Balakin
+license: MIT
+description: Universal Creation Engine modding guidelines for Fallout 4 and Skyrim SE/AE covering BethesdaMCP/Mutagen workflows, conflict-free architecture, MO2 VFS invariants, and release verification.
+
+suggested_prompts:
+  - Audit my Fallout 4 or Skyrim mod load order and plugin conflicts via BethesdaMCP
+  - Review this Bethesda mod build pipeline for master hygiene, determinism, and engine traps
+  - Plan a conflict-free Creation Engine patch using runtime patchers, assets, or ESL plugins
+
+include:
+  rules:
+    - bethesda-modding
+  skills: []
+  agents: []
+  mcp: []
